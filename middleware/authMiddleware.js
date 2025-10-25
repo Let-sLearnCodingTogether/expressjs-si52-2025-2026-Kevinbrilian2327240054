@@ -14,7 +14,7 @@ export const protect = (req, res, next) => {
                 });
             }
 
-            req.user = user
+            req.user = user;
 
             return next(); 
         }
